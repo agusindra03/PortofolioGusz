@@ -1,0 +1,2 @@
+# PortofolioGusz
+web portofolio saya 
